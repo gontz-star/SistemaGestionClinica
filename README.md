@@ -30,6 +30,8 @@ Aplicación de consola desarrollada en \*\*C# (.NET)\*\* como trabajo práctico 
 
 \- Estadísticas de atención (totales, porcentajes de urgencias nivel 1 y libres, consultorios generales con receta y salas de diagnóstico con ecografías).
 
+## Diagrama de Clases (UML)
+![Diagrama UML - Sistema de Gestión Clínica](docs/diagrama-uml.png)
 
 
 \## Cómo ejecutarlo
