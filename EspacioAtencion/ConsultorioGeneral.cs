@@ -1,11 +1,4 @@
-﻿/*
- * Created by SharpDevelop.
- * User: logfk
- * Date: 21/10/2026
- * Time: 16:43
- * 
- * To change this template use Tools | Options | Coding | Edit Standard Headers.
- */
+﻿
 using System;
 
 namespace Clinica
